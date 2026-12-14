@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Review card · Brow&amp;Beauty Aesthetic Clinic</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+@page{size:A6;margin:0}*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#eee;display:flex;flex-direction:column;align-items:center;gap:18px;padding:24px}
+.card{width:105mm;height:148mm;background:#fbf7f1;border:1px solid #e3d8c6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12mm 9mm;color:#2a211b}
+.k{font:600 10px/1 Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#a07c4a}
+h1{font-weight:400;font-size:25px;line-height:1.15;margin:10px 0 6px}
+.loc{font:12px Arial,sans-serif;color:#7a6c60}
+.big{font-size:21px;font-style:italic;margin:16px 0 12px}
+#qr{background:#fff;padding:9px;border:1px solid #e3d8c6}
+.s{font:13px/1.45 Arial,sans-serif;color:#5d5249;margin-top:13px}
+.stars{color:#c9a36a;font-size:20px;letter-spacing:4px;margin-top:8px}
+.bar{font:13px Arial,sans-serif;color:#555;max-width:420px;text-align:center}
+button{font:600 14px Arial,sans-serif;padding:10px 20px;border-radius:99px;border:0;background:#2a211b;color:#fff;cursor:pointer}
+@media print{body{background:none;padding:0}.bar,button{display:none}.card{border:0}}
+</style></head><body>
+<p class="bar">A free printable review card for Brow&amp;Beauty Aesthetic Clinic. Print it (A6 or postcard size) and put it at reception. The QR code opens your Google Maps page, where clients can tap "Write a review".</p>
+<button onclick="print()">Print card</button>
+<div class="card"><span class="k">Thank you for visiting</span><h1>Brow&amp;Beauty Aesthetic Clinic</h1><span class="loc">Al Wasl Road, Jumeirah</span>
+<p class="big">Loved your visit?</p><div id="qr"></div>
+<p class="s">Scan to leave us a quick Google review.<br>It means the world to our team.</p><div class="stars">★★★★★</div></div>
+<script>new QRCode(document.getElementById("qr"),{text:"https://www.google.com/maps/search/?api=1&query=Brow%26Beauty%20Aesthetic%20Clinic%20Al%20Wasl%20Road%20Dubai",width:150,height:150,colorDark:"#2a211b",colorLight:"#ffffff"});</script>
+</body></html>
